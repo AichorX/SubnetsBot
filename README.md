@@ -1,4 +1,4 @@
-# 🎯 Subnet Alpha Trading Bots
+# 🎯 Bittensor Subnet Alpha Trading Bots
 
 A complete trading system for Bittensor subnet alpha tokens with two complementary bots:
 
